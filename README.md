@@ -101,7 +101,7 @@ Add to (root) `pom.xml`:
         <plugin>
             <groupId>io.github.gitflow-incremental-builder</groupId>
             <artifactId>gitflow-incremental-builder</artifactId>
-            <version>5.0.0</version>
+            <version>5.0.1</version>
             <extensions>true</extensions>
             <configuration>
                 <!-- ... -->
@@ -132,7 +132,7 @@ Add to (root) `pom.xml`:
         <extension>
             <groupId>io.github.gitflow-incremental-builder</groupId>
             <artifactId>gitflow-incremental-builder</artifactId>
-            <version>5.0.0</version>
+            <version>5.0.1</version>
         </extension>
     </extensions>
     <!-- ... -->
@@ -194,7 +194,7 @@ $ cat pom.xml
             <extension>
                 <groupId>io.github.gitflow-incremental-builder</groupId>
                 <artifactId>gitflow-incremental-builder</artifactId>
-                <version>5.0.0</version>
+                <version>5.0.1</version>
             </extension>
         </extensions>
     </build>
