@@ -138,7 +138,7 @@ jobs:
           - {
             name: "JDK 25 & Maven 3.10",
             java-version: 25,
-            maven-version: 3.10.0
+            maven-version: 3.10.3
           }
           - {
             name: "JDK 25 & Maven 4.0",
