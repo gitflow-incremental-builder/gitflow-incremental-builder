@@ -40,6 +40,11 @@ jobs:
       with:
         distribution: temurin
         java-version: 25
+    - name: Cache Maven Binary
+      uses: actions/cache@v6
+      with:
+        path: ${{ runner.tool_cache }}/maven/3.10.3
+        key: ${{ runner.os }}-maven-bin-3.10.3
     - name: Set up Maven
       uses: stCarolas/setup-maven@v5.1
       with:
@@ -153,6 +158,11 @@ jobs:
       with:
         distribution: temurin
         java-version: ${{ matrix.java-maven.java-version }}
+    - name: Cache Maven Binary
+      uses: actions/cache@v6
+      with:
+        path: ${{ runner.tool_cache }}/maven/${{ matrix.java-maven.maven-version }}
+        key: ${{ runner.os }}-maven-bin-${{ matrix.java-maven.maven-version }}
     - name: Set up Maven
       uses: stCarolas/setup-maven@v5.1
       with:
