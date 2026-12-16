@@ -22,9 +22,6 @@ updates:
     - dependency-name: org.slf4j:slf4j-api
       versions:
       - ">= 0"
-    - dependency-name: ch.qos.logback:logback-classic
-      versions:
-      - ">= 0"
   - package-ecosystem: "github-actions"
     target-branch: "main"
     directory: "/"
@@ -38,8 +35,12 @@ updates:
       prefix: "[4.x] "
     directory: "/"
     schedule:
-      interval: daily
+      interval: weekly
     open-pull-requests-limit: 10
+    allow:
+    - dependency-name: org.apache.maven:maven-core
+    - dependency-name: org.codehaus.plexus:*
+    - dependency-name: org.eclipse.jgit:*
     ignore:
     - dependency-name: org.eclipse.jgit:*
       versions:
@@ -50,18 +51,9 @@ updates:
     - dependency-name: ch.qos.logback:logback-classic
       versions:
       - ">= 1.3.0"
-    - dependency-name: javax.inject:javax.inject
-      versions:
-      - ">= 0"
-    - dependency-name: net.sf.saxon:Saxon-HE
-      versions:
-      - ">= 0"
     - dependency-name: org.apache.maven:maven-core
       versions:
-      - ">= 0"
-    - dependency-name: org.slf4j:slf4j-api
-      versions:
-      - ">= 0"
+      - ">= 3.10.0"
     # https://webtide.com/jetty-10-and-11-have-arrived/ (javax support still needed for JGit GitServlet)
     - dependency-name: org.eclipse.jetty:jetty-server
       versions:
